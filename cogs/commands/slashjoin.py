@@ -2,7 +2,10 @@ import discord
 from discord.commands import slash_command
 from shared.lavalinkclass import LavalinkVoiceClient
 
-from private.essentials import STREAM_LINK
+#from private.essentials import STREAM_LINK
+
+# litte a bit of research won't hurt, right?
+STREAM_LINK = 'http://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3'
 
 class Music(discord.ext.commands.Cog):
 
